@@ -1,0 +1,5 @@
+# 个人资料不上传到公开仓库
+需求.wps
+*.xlsx
+.DS_Store
+node_modules/
